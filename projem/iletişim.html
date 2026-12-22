@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | Av. Ayşen Doğhan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>Hukuki Danışmanlık ve Avukatlık Hizmetleri</span>
+        <div>
+            <a href="tel:+905511821343">📞 +90 551 182 13 43</a>
+        </div>
+    </div>
+
+    <header>
+        <a href="index.html" class="logo-area">
+            <div class="logo-icon brand-font">AD</div>
+            <div class="logo-text">
+                <h1>AV. AYŞEN DOĞHAN</h1>
+                <span>Hukuk &amp; Danışmanlık</span>
+            </div>
+        </a>
+
+        <button type="button" class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+
+        <nav>
+            <nav>
+            <ul id="navMenu">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="uzmanlik alanlari.html" class="">Çalışma Alanları</a></li>
+                <li><a href="hakkımızda.html" class="">Hakkımızda</a></li>
+                <li><a href="hizmetler ücretti.html" class="btn-nav-fee ">📄 Hizmet Ücretleri (2026-2027)</a></li>
+                <li><a href="iletişim.html" class="active-link">İletişim</a></li>
+            </ul>
+        </nav>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-banner">
+            <span>Bize Ulaşın</span>
+            <h2>İletişim &amp; Konum Bilgileri</h2>
+            <p>Hukuki danışmanlık ve randevu talepleriniz için telefon, WhatsApp veya ofis adresimiz üzerinden bize ulaşabilirsiniz.</p>
+        </div>
+
+        <section class="section-block">
+            <div class="contact-grid">
+                <div class="contact-box">
+                    <div class="contact-item">
+                        <h4>📞 Telefon &amp; WhatsApp İletişim Hattı</h4>
+                        <p><strong>+90 551 182 13 43</strong></p>
+                        <p>Hafta içi 09:00 - 18:00 saatleri arasında doğrudan arayabilir veya 7/24 WhatsApp üzerinden mesaj gönderebilirsiniz.</p>
+                        <div class="action-buttons">
+                            <a href="tel:+905511821343" class="btn btn-call">📞 İster Ara (+90 551 182 13 43)</a>
+                            <a href="https://wa.me/905511821343?text=Merhaba%20Ay%C5%9Fen%20Han%C4%B1m,%20hukuki%20dan%C4%B1%C5%9Fmanl%C4%B1k%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">💬 İster WhatsApp'tan Mesaj At</a>
+                        </div>
+                    </div>
+
+                    <hr class="contact-divider">
+
+                    <div class="contact-item contact-item-last">
+                        <h4>📍 Ofis Konumu (Google Haritalar / GPS)</h4>
+                        <p>Ofisimizi ziyaret etmek ve yol tarifi almak için aşağıdaki konum bağlantısını kullanabilirsiniz:</p>
+                        <p class="map-link-note"><strong>Harita Bağlantısı:</strong> https://maps.app.goo.gl/CBLYM5DE4QKMDEdm9</p>
+                        <a href="https://maps.app.goo.gl/CBLYM5DE4QKMDEdm9" target="_blank" rel="noopener noreferrer" class="btn btn-map">🗺️ Google Haritalar'da Aç / Yol Tarifi Al</a>
+                    </div>
+                </div>
+
+                <div class="contact-box">
+                    <h4 class="form-title">Hızlı Randevu / WhatsApp Mesaj Formu</h4>
+                    <form onsubmit="sendToWhatsApp(event)">
+                        <div class="form-group">
+                            <label for="adSoyad">Adınız Soyadınız</label>
+                            <input type="text" id="adSoyad" placeholder="Adınız ve soyadınız" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="konu">Hukuki Konu</label>
+                            <input type="text" id="konu" placeholder="Örn: Boşanma, İş Hukuku, İcra, Danışmanlık..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mesaj">Kısa Açıklamanız</label>
+                            <textarea id="mesaj" rows="4" placeholder="Durumunuzu kısaca özetleyebilirsiniz..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-whatsapp btn-full">💬 Bilgileri WhatsApp ile Gönder</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>DOĞHAN</strong> | Hukuk ve Danışmanlık Bürosu</p>
+
+        <p class="copyright">
+            Telefon &amp; WhatsApp:
+            <a href="tel:+905511821343" class="footer-link">+90 551 182 13 43</a>
+            |
+            <a href="https://maps.app.goo.gl/CBLYM5DE4QKMDEdm9" target="_blank" rel="noopener noreferrer" class="footer-link">Konum Haritası</a>
+        </p>
+
+        <div class="legal-note">
+            Yasal Uyarı: Bu web sitesinde yer alan bilgiler Türkiye Barolar Birliği Meslek Kuralları ve Reklam Yasağı Yönetmeliği çerçevesinde yalnızca bilgilendirme amacıyla hazırlanmıştır.
+        </div>
+
+        <p class="copyright">
+            2026 DOĞHAN Hukuk ve Danışmanlık Bürosu. Tüm Hakları Saklıdır.
+        </p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

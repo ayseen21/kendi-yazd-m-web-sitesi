@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hizmet Ücretleri (2026-2027) | Av. Ayşen Doğhan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>Hukuki Danışmanlık ve Avukatlık Hizmetleri</span>
+        <div>
+            <a href="tel:+905511821343">📞 +90 551 182 13 43</a>
+        </div>
+    </div>
+
+    <header>
+        <a href="index.html" class="logo-area">
+            <div class="logo-icon brand-font">AD</div>
+            <div class="logo-text">
+                <h1>AV. AYŞEN DOĞHAN</h1>
+                <span>Hukuk &amp; Danışmanlık</span>
+            </div>
+        </a>
+
+        <button type="button" class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+
+        <nav>
+         <ul id="navMenu">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="uzmanlik alanlari.html" class="active-link">Çalışma Alanları</a></li>
+                <li><a href="hakkımızda.html" class="">Hakkımızda</a></li>
+                <li><a href="hizmetler ücretti.html" class="btn-nav-fee ">📄 Hizmet Ücretleri (2026-2027)</a></li>
+                <li><a href="iletişim.html" class="">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-banner">
+            <span>Resmi Ücret Rehberi</span>
+            <h2>Avukatlık Hizmet Ücretleri (2026 - 2027)</h2>
+            <p>Avukatlık Asgari Ücret Tarifesi kapsamında 2026 - 2027 dönemine ait hukuki danışmanlık ve dava takip ücretleri tablosu.</p>
+        </div>
+
+        <section class="section-block services-bg">
+            <div class="tariff-container">
+                <div class="tariff-toolbar">
+                    <input type="text" id="tariffSearch" class="search-fee" onkeyup="filterTariff()" placeholder="🔍 İşlem veya dava türü ara (örn: boşanma, icra, danışma)...">
+                    <a href="avukatlarinhizmetucretleri.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-gold pdf-btn">📥 PDF Belgesini Aç / İndir</a>
+                </div>
+
+                <div class="table-wrapper">
+                    <table class="tariff-table" id="tariffTable">
+                        <thead>
+                            <tr>
+                                <th>Hukuki Yardım / Dava Türü</th>
+                                <th>2026 Tarife</th>
+                                <th>2027 Tarife</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="section-row"><td colspan="3">BİRİNCİ KISIM - BİRİNCİ BÖLÜM: Dava ve Takiplerin Dışındaki Hukuki Yardımlar</td></tr>
+                            <tr><td>1. Büroda sözlü danışma (ilk bir saate kadar)</td><td class="price-col">2.300,00 TL</td><td class="price-col">3.500,00 TL</td></tr>
+                            <tr><td>- Takip eden her saat için</td><td class="price-col">1.300,00 TL</td><td class="price-col">1.500,00 TL</td></tr>
+                            <tr><td>2. Çağrı üzerine gidilen yerde sözlü danışma (ilk bir saate kadar)</td><td class="price-col">4.800,00 TL</td><td class="price-col">6.000,00 TL</td></tr>
+                            <tr><td>- Takip eden her saat için</td><td class="price-col">2.500,00 TL</td><td class="price-col">3.000,00 TL</td></tr>
+                            <tr><td>3. Yazılı danışma için (ilk bir saate kadar)</td><td class="price-col">4.800,00 TL</td><td class="price-col">6.000,00 TL</td></tr>
+                            <tr><td>- Takip eden her saat için</td><td class="price-col">2.300,00 TL</td><td class="price-col">3.000,00 TL</td></tr>
+                            <tr><td>4. Her türlü dilekçe yazılması, ihbarname, ihtarname, protesto düzenlenmesinde</td><td class="price-col">3.600,00 TL</td><td class="price-col">4.500,00 TL</td></tr>
+                            <tr><td>5/a. Kira sözleşmesi ve benzeri belgelerin hazırlanması</td><td class="price-col">4.400,00 TL</td><td class="price-col">6.000,00 TL</td></tr>
+                            <tr><td>5/b. Tüzük, yönetmelik, miras sözleşmesi, vasiyetname, vakıf senedi hazırlama</td><td class="price-col">19.000,00 TL</td><td class="price-col">24.000,00 TL</td></tr>
+                            <tr><td>5/c. Şirket ana sözleşmesi, şirketlerin devir ve birleşmesi vb. ticari sözleşmeler</td><td class="price-col">11.400,00 TL</td><td class="price-col">16.000,00 TL</td></tr>
+
+                            <tr class="section-row"><td colspan="3">BİRİNCİ KISIM - İKİNCİ BÖLÜM: İş Takibi Konusundaki Hukuki Yardımlar</td></tr>
+                            <tr><td>1. Durumun belgelendirilmesi, ödeme aşamasındaki paranın tahsili, belge örneği çıkarma</td><td class="price-col">3.800,00 TL</td><td class="price-col">5.000,00 TL</td></tr>
+                            <tr><td>2/a. Bir hakkın doğumu, tespiti, tescili, nakli, değiştirilmesi veya korunması işleri</td><td class="price-col">6.300,00 TL</td><td class="price-col">9.000,00 TL</td></tr>
+                            <tr><td>2/b. Sürekli sözleşmeli bankalar ve finans kuruluşlarına verilen ipotek tesisi/fekki işleri</td><td class="price-col">1.300,00 TL</td><td class="price-col">2.250,00 TL</td></tr>
+                            <tr><td>3. Tüzel kişi tacirlerin şirket kuruluşu, ruhsat/imtiyaz alımı ve Türk vatandaşlığına kabul</td><td class="price-col">31.900,00 TL</td><td class="price-col">45.000,00 TL</td></tr>
+                            <tr><td>4. Vergi uzlaşma komisyonlarında takip edilen işler için</td><td class="price-col">12.900,00 TL</td><td class="price-col">18.000,00 TL</td></tr>
+                            <tr><td>5/a. Uluslararası yargı yerlerinde takip edilen işler (Duruşmasız)</td><td class="price-col">63.300,00 TL</td><td class="price-col">80.000,00 TL</td></tr>
+                            <tr><td>5/b. Uluslararası yargı yerlerinde takip edilen işler (Duruşmalı)</td><td class="price-col">109.400,00 TL</td><td class="price-col">150.000,00 TL</td></tr>
+                            <tr><td>6. İl ve ilçe tüketici hakem heyetleri, sebze ve meyve hal hakem heyetleri (Maktu)</td><td class="price-col">3.200,00 TL</td><td class="price-col">5.000,00 TL</td></tr>
+
+                            <tr class="section-row"><td colspan="3">ÜÇÜNCÜ &amp; DÖRDÜNCÜ BÖLÜM: Sözleşmeli Avukatlık Aylık Ücretleri</td></tr>
+                            <tr><td>Yapı kooperatiflerinde zorunlu sözleşmeli avukatlık (Aylık)</td><td class="price-col">10.500,00 TL</td><td class="price-col">19.200,00 TL</td></tr>
+                            <tr><td>Anonim şirketlerde zorunlu sözleşmeli avukatlık (Aylık)</td><td class="price-col">15.800,00 TL</td><td class="price-col">32.000,00 TL</td></tr>
+                            <tr><td>Özel kişi ve tüzel kişilerin sözleşmeli avukatlarına ödeyecekleri aylık ücret</td><td class="price-col">15.800,00 TL</td><td class="price-col">25.000,00 TL</td></tr>
+                            <tr><td>Kamu kurum ve kuruluşlarının sözleşmeli avukatlarına ödeyecekleri aylık ücret</td><td class="price-col">15.800,00 TL</td><td class="price-col">25.000,00 TL</td></tr>
+
+                            <tr class="section-row"><td colspan="3">İKİNCİ KISIM - BİRİNCİ BÖLÜM: Maktu Ücrete Bağlı Hukuki Yardımlar</td></tr>
+                            <tr><td>1/a. İhtiyati haciz, ihtiyati tedbir, delil tespiti, icranın geri bırakılması (Duruşmasız)</td><td class="price-col">4.700,00 TL</td><td class="price-col">7.500,00 TL</td></tr>
+                            <tr><td>1/b. İhtiyati haciz, ihtiyati tedbir, delil tespiti, icranın geri bırakılması (Duruşmalı)</td><td class="price-col">5.900,00 TL</td><td class="price-col">9.500,00 TL</td></tr>
+                            <tr><td>2. Ortaklığın giderilmesi için satış memurluğunda yapılacak işlerin takibi</td><td class="price-col">7.600,00 TL</td><td class="price-col">12.500,00 TL</td></tr>
+                            <tr><td>3. Ortaklığın giderilmesi ve taksim davaları için</td><td class="price-col">17.400,00 TL</td><td class="price-col">28.500,00 TL</td></tr>
+                            <tr><td>4/a. Vergi Mahkemelerinde takip edilen dava ve işler (Duruşmasız)</td><td class="price-col">10.500,00 TL</td><td class="price-col">18.000,00 TL</td></tr>
+                            <tr><td>4/b. Vergi Mahkemelerinde takip edilen dava ve işler (Duruşmalı)</td><td class="price-col">20.900,00 TL</td><td class="price-col">36.000,00 TL</td></tr>
+                            <tr><td>5. Tüketici Mahkemelerinde kredi taksitlerinin veya faizinin uyarlanması davaları</td><td class="price-col">8.700,00 TL</td><td class="price-col">14.000,00 TL</td></tr>
+
+                            <tr class="section-row"><td colspan="3">İKİNCİ KISIM - İKİNCİ BÖLÜM: Mahkemeler ve İcra Daireleri Maktu Ücretleri</td></tr>
+                            <tr><td>1. İcra Dairelerinde yapılan takipler için</td><td class="price-col">3.600,00 TL</td><td class="price-col">6.000,00 TL</td></tr>
+                            <tr><td>2. İcra Mahkemelerinde takip edilen işler için</td><td class="price-col">4.200,00 TL</td><td class="price-col">7.000,00 TL</td></tr>
+                            <tr><td>3. İcra Mahkemelerinde takip edilen dava ve duruşmalı işler için</td><td class="price-col">6.800,00 TL</td><td class="price-col">12.000,00 TL</td></tr>
+                            <tr><td>4. Tahliyeye ilişkin icra takipleri için</td><td class="price-col">7.400,00 TL</td><td class="price-col">13.500,00 TL</td></tr>
+                            <tr><td>5. İcra Mahkemelerinde takip edilen ceza işleri için</td><td class="price-col">5.600,00 TL</td><td class="price-col">10.000,00 TL</td></tr>
+                            <tr><td>6. Çocuk teslimi ve kişisel ilişki kurulması kararlarına muhalefet işleri</td><td class="price-col">-</td><td class="price-col">12.000,00 TL</td></tr>
+                            <tr><td>7. Ceza soruşturma evresinde takip edilen işler için</td><td class="price-col">5.300,00 TL</td><td class="price-col">8.000,00 TL</td></tr>
+                            <tr><td>8. Sulh Hukuk Mahkemelerinde takip edilen davalar için</td><td class="price-col">10.700,00 TL</td><td class="price-col">18.000,00 TL</td></tr>
+                            <tr><td>9. Sulh Ceza Hakimlikleri ve İnfaz Hakimliklerinde takip edilen davalar için</td><td class="price-col">8.000,00 TL</td><td class="price-col">13.500,00 TL</td></tr>
+                            <tr><td>10. Asliye Mahkemelerinde (Asliye Hukuk, Aile, İş, Ticaret, Asliye Ceza) takip edilen davalar</td><td class="price-col">17.900,00 TL</td><td class="price-col">30.000,00 TL</td></tr>
+                            <tr><td>11. Tüketici Mahkemelerinde takip edilen davalar için</td><td class="price-col">9.000,00 TL</td><td class="price-col">15.000,00 TL</td></tr>
+                            <tr><td>12. Fikri ve Sınai Haklar Mahkemelerinde takip edilen davalar için</td><td class="price-col">25.500,00 TL</td><td class="price-col">40.000,00 TL</td></tr>
+                            <tr><td>13. Ağır Ceza Mahkemelerinde takip edilen davalar için</td><td class="price-col">29.800,00 TL</td><td class="price-col">48.000,00 TL</td></tr>
+                            <tr><td>14. Çocuk Mahkemelerinde takip edilen davalar için</td><td class="price-col">17.000,00 TL</td><td class="price-col">30.000,00 TL</td></tr>
+                            <tr><td>15. Çocuk Ağır Ceza Mahkemelerinde takip edilen davalar için</td><td class="price-col">29.800,00 TL</td><td class="price-col">48.000,00 TL</td></tr>
+                            <tr><td>16. Askerlik Kanunu uyarınca Disiplin Kurullarında takip edilen davalar için</td><td class="price-col">11.700,00 TL</td><td class="price-col">18.000,00 TL</td></tr>
+                            <tr><td>17/a. İdare ve Vergi Mahkemelerinde takip edilen davalar (Duruşmasız)</td><td class="price-col">10.500,00 TL</td><td class="price-col">18.000,00 TL</td></tr>
+                            <tr><td>17/b. İdare ve Vergi Mahkemelerinde takip edilen davalar (Duruşmalı)</td><td class="price-col">20.900,00 TL</td><td class="price-col">36.000,00 TL</td></tr>
+                            <tr><td>18/a. Bölge Adliye ve Bölge İdare Mahkemeleri (İlk derecede görülen davalar)</td><td class="price-col">16.500,00 TL</td><td class="price-col">25.000,00 TL</td></tr>
+                            <tr><td>18/b. İstinaf yolu ile görülen bir duruşması olan işler için</td><td class="price-col">10.200,00 TL</td><td class="price-col">16.000,00 TL</td></tr>
+                            <tr><td>18/c. İstinaf yolu ile görülen birden fazla duruşması veya keşif işlemi olan işler</td><td class="price-col">20.400,00 TL</td><td class="price-col">32.000,00 TL</td></tr>
+                            <tr><td>19. Sayıştay'da görülen hesap yargılamaları (Duruşmasız / Duruşmalı)</td><td class="price-col">17.100 / 32.000 TL</td><td class="price-col">24.000 / 46.500 TL</td></tr>
+                            <tr><td>20. Yargıtay'da ilk derecede görülen davalar için</td><td class="price-col">32.000,00 TL</td><td class="price-col">46.500,00 TL</td></tr>
+                            <tr><td>21. Danıştay'da ilk derecede görülen davalar (Duruşmasız / Duruşmalı)</td><td class="price-col">17.100 / 34.200 TL</td><td class="price-col">28.000 / 56.000 TL</td></tr>
+                            <tr><td>22. Yargıtay, Danıştay ve Sayıştay'da temyiz yolu ile görülen işlerin duruşması için</td><td class="price-col">17.100,00 TL</td><td class="price-col">28.000,00 TL</td></tr>
+                            <tr><td>23. Uyuşmazlık Mahkemesindeki davalar için</td><td class="price-col">19.800,00 TL</td><td class="price-col">-</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>DOĞHAN</strong> | Hukuk ve Danışmanlık Bürosu</p>
+
+        <p class="copyright">
+            Telefon &amp; WhatsApp:
+            <a href="tel:+905511821343" class="footer-link">+90 551 182 13 43</a>
+            |
+            <a href="https://maps.app.goo.gl/CBLYM5DE4QKMDEdm9" target="_blank" rel="noopener noreferrer" class="footer-link">Konum Haritası</a>
+        </p>
+
+        <div class="legal-note">
+            Yasal Uyarı: Bu web sitesinde yer alan bilgiler Türkiye Barolar Birliği Meslek Kuralları ve Reklam Yasağı Yönetmeliği çerçevesinde yalnızca bilgilendirme amacıyla hazırlanmıştır.
+        </div>
+
+        <p class="copyright">
+            2026 DOĞHAN Hukuk ve Danışmanlık Bürosu. Tüm Hakları Saklıdır.
+        </p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
